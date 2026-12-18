@@ -57,7 +57,7 @@ class _MyAppState extends State<MyApp> {
             debugShowCheckedModeBanner: false,
             title: 'Flutter Demo',
             theme: Styles.themeData(themeChangeProvider.darkTheme, context),
-            home: const ViewDetailVideoScreen(),
+            home: const HomeScreen(),
           );
         }));
   }
